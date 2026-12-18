@@ -726,16 +726,6 @@ body.hide-news .layout {
   line-height: 1.45;
 }
 
-.site-footer {
-  padding: 10px 0 0;
-  color: var(--ink-faint);
-  text-align: center;
-}
-
-.site-footer p {
-  font-size: 0.82rem;
-}
-
 @media (max-width: 1080px) {
   .layout {
     grid-template-columns: 250px minmax(0, 1fr);

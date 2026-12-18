@@ -6,18 +6,18 @@ window.SITE_DATA = {
     avatar: "assets/homepage/me.jpg",
     intro: [
       {
-        html: "Hi!👋 I am <strong>Yicheng Ji (季奕丞)</strong>, a <strong>PhD student</strong> at the Institute of Artificial Intelligence, College of Computer Science and Technology, <strong>Zhejiang University</strong>, advised by Prof. <a href=\"https://scholar.google.com/citations?user=fZoYJz8AAAAJ&hl=en&authuser=2\" target=\"_blank\" rel=\"noreferrer\">Huan Li</a>. I also work closely with <a href=\"https://scholar.google.com/citations?user=JSvMHnEAAAAJ&hl=en&authuser=2\" target=\"_blank\" rel=\"noreferrer\">Jun Zhang</a>. Previously, I received my B.S. degree from the <strong>Turing Class</strong> (an elite AI program) at Chu Kochen Honors College, Zhejiang University (浙江大学竺可桢学院图灵班). My academic interests are centered on <strong>Efficient Video Understanding and Generation</strong>, as well as <strong>video world models</strong>."
+        html: "Hi!👋 I am <strong>Yicheng Ji (季奕丞)</strong>, a <strong>PhD student</strong> at the Institute of Artificial Intelligence, College of Computer Science and Technology, <strong>Zhejiang University</strong>, advised by Prof. <a href=\"https://scholar.google.com/citations?user=fZoYJz8AAAAJ&hl=en&authuser=2\" target=\"_blank\" rel=\"noreferrer\">Huan Li</a>. I also work closely with <a href=\"https://scholar.google.com/citations?user=JSvMHnEAAAAJ&hl=en&authuser=2\" target=\"_blank\" rel=\"noreferrer\">Jun Zhang</a>. Previously, I received my B.S. degree from the <strong>Turing Class</strong> (an elite AI program) at Chu Kochen Honors College, Zhejiang University (浙江大学竺可桢学院图灵班). My research focuses on <strong>vision-language models</strong> and <strong>code-to-video generation</strong>. I study how models can understand and generate long video streams in real time."
       }
     ],
     interests: [
-      "Efficient Video Understanding",
-      "Efficient Video Generation",
-      "Video World Model",
-      "Multimodal Speculative Decoding"
+      "Vision-Language Models",
+      "Streaming Video Understanding",
+      "Code-to-Video Generation",
+      "Real-Time Video Generation"
     ],
     status:
-      "I am actively seeking internship. Feel free to contact me!",
-    lastUpdated: "Last Updated: 2026-05-15",
+      "I’m currently interning with the HappyWan team at Alibaba Token Foundry, working on real-time video interactions.",
+    lastUpdated: "Last Updated: 2026-12-18",
     contacts: [
       {
         label: "Email",
@@ -56,7 +56,8 @@ window.SITE_DATA = {
       items: [
         {
           role: "B.S. · Zhejiang University",
-          time: "Sep 2021 - Jun 2025"
+          time: "Sep 2021 - Jun 2025",
+          detail: "Turing Class, Chu Kochen Honors College (竺可桢学院图灵班)"
         },
         {
           role: "PhD · Zhejiang University",
@@ -68,12 +69,14 @@ window.SITE_DATA = {
       group: "Internships",
       items: [
         {
-          role: "Research Intern · Video Rebirth",
-          time: "Aug 2025 - Apr 2026"
+          role: "Intern · Alibaba Token Foundry · HappyWan",
+          time: "Aug 2026 – Present",
+          detail: "I work on real-time video interactions and code-to-video generation."
         },
         {
-          role: "Research Intern · Alibaba Cloud",
-          time: "May 2026 - Now"
+          role: "Research Intern · Video Rebirth · Game World Model Team",
+          time: "Aug 2025 – Apr 2026",
+          detail: "I worked on real-time game world models and efficient streaming video generation."
         }
       ]
     }
@@ -90,7 +93,33 @@ window.SITE_DATA = {
       { src: "assets/homepage/7.jpg", alt: "More About Me photo 7" }
     ]
   },
+  projects: [
+    {
+      title: "Happy Oyster 1.5",
+      authors: "Contributor · Alibaba Token Foundry",
+      image: "assets/happy-oyster.png",
+      links: [{ label: "Project", href: "https://www.happyoyster.com/" }]
+    },
+    {
+      title: "Olympus",
+      authors: "Core Contributor · Video Rebirth",
+      image: "assets/olympus.png",
+      links: [{ label: "Project Demo", href: "https://www.m.aitntnews.com/newDetail.html?newId=27720" }]
+    }
+  ],
   publications: [
+    {
+      venue: "ICLR",
+      year: "2027",
+      title: "Forcing-KV: Hybrid KV Cache Compression for Efficient Autoregressive Video Diffusion",
+      authors:
+        "<u>Yicheng Ji</u>, Zhizhou Zhong, Jun Zhang, Qin Yang, Xitai Jin, Ying Qin, Wenhan Luo, Shuiyang Mao, Wei Liu, and Huan Li",
+      image: "assets/forcingkv.png",
+      links: [
+        { label: "OpenReview", href: "https://openreview.net/forum?id=10fWGFFHX7" },
+        { label: "arXiv", href: "https://arxiv.org/abs/2605.09681" }
+      ]
+    },
     {
       venue: "ACL Main",
       year: "2026",
@@ -111,17 +140,6 @@ window.SITE_DATA = {
       image: "assets/specvlm.png",
       links: [
         { label: "Paper", href: "https://aclanthology.org/2025.emnlp-main.366/" }
-      ]
-    },
-    {
-      venue: "arXiv",
-      year: "2026",
-      title: "Forcing-KV: Hybrid KV Cache Compression for Efficient Autoregressive Video Diffusion Models",
-      authors:
-        "<u>Yicheng Ji</u>, Zhizhou Zhong, Jun Zhang, Qin Yang, Xitai Jin, Ying Qin, Wenhan Luo, Shuiyang Mao, Wei Liu, and Huan Li",
-      image: "assets/forcingkv.png",
-      links: [
-        { label: "arXiv", href: "https://arxiv.org/abs/2605.09681" }
       ]
     },
     {
@@ -147,6 +165,30 @@ window.SITE_DATA = {
       ]
     },
     {
+      venue: "Under Review",
+      title: "Video-PiD: One-Step High Resolution Streaming Pixel Diffusion Renderer for Video World Models",
+      authors: "Xijun Wang, Yizhen Zhang, Zanwei Zhou, Yuchi Xu, Liangyu Yuan, <u>Yicheng Ji</u>, et al.",
+      image: "assets/video-pid.png",
+      links: [{ label: "Paper", href: "https://arxiv.org/abs/2612.01206" }]
+    },
+    {
+      venue: "Under Review",
+      title: "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+      authors: "Jingyang Ou, Ziheng Chen, Hongzhou Zhu, Liangyu Yuan, <u>Yicheng Ji</u>, et al.",
+      image: "assets/causal-self-forcing.png",
+      links: [
+        { label: "Paper", href: "https://arxiv.org/abs/2611.38678" },
+        { label: "Code", href: "https://github.com/ML-GSAI/Causal-Self-Forcing" }
+      ]
+    },
+    {
+      venue: "Under Review",
+      title: "Think Locally, Refine Globally for Memory-Efficient 3D Reconstruction",
+      authors: "Jingke Zhou, Chenhang Ma, Zhizhou Zhong, Mingkai Liu, Zhuang Zhou, <u>Yicheng Ji</u>, et al.",
+      image: "assets/think-locally.png",
+      links: [{ label: "Paper", href: "https://arxiv.org/abs/2609.21437" }]
+    },
+    {
       venue: "arXiv",
       year: "2025",
       title: "AnyTalker: Scaling Multi-Person Talking Video Generation with Interactivity Refinement",
@@ -168,6 +210,5 @@ window.SITE_DATA = {
         { label: "arXiv", href: "https://arxiv.org/html/2605.09104v1" }
       ]
     }
-  ],
-  footerText: "Powered by a lightweight static site and ready for GitHub Pages."
+  ]
 };

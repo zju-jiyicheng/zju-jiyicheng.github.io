@@ -230,30 +230,23 @@
     });
   }
 
-  function renderPublications(publications) {
-    var list = document.getElementById("publication-list");
+  function renderCards(listId, publications) {
+    var list = document.getElementById(listId);
     clear(list);
-
-    if (!publications || !publications.length) {
-      var emptyState = document.createElement("article");
-      emptyState.className = "publication-card publication-card-empty";
-      emptyState.innerHTML =
-        '<div class="publication-content"><div class="publication-title">Publications will be updated soon.</div><p class="publication-description">This section is reserved for selected papers and research outputs.</p></div>';
-      list.appendChild(emptyState);
-      return;
-    }
 
     publications.forEach(function (publication) {
       var article = document.createElement("article");
       article.className = "publication-card";
 
-      var media = document.createElement("div");
-      media.className = "publication-media";
-
-      var image = document.createElement("img");
-      image.src = publication.image;
-      image.alt = publication.title + " figure";
-      media.appendChild(image);
+      if (publication.image) {
+        var media = document.createElement("div");
+        media.className = "publication-media";
+        var image = document.createElement("img");
+        image.src = publication.image;
+        image.alt = publication.title + " figure";
+        media.appendChild(image);
+        article.appendChild(media);
+      }
 
       var content = document.createElement("div");
       content.className = "publication-content";
@@ -282,7 +275,7 @@
       var venue = document.createElement("span");
       venue.className = "venue";
       venue.textContent = [publication.venue, publication.year].filter(Boolean).join(" ");
-      meta.appendChild(venue);
+      if (venue.textContent) meta.appendChild(venue);
 
       (publication.links || []).forEach(function (linkData) {
         meta.appendChild(createTextLink(linkData, "text-link"));
@@ -293,9 +286,8 @@
       if (publication.description) {
         content.appendChild(description);
       }
-      content.appendChild(meta);
+      if (meta.childElementCount) content.appendChild(meta);
 
-      article.appendChild(media);
       article.appendChild(content);
       list.appendChild(article);
     });
@@ -338,7 +330,7 @@
   renderOverview(siteData.overview);
   renderMoreAbout(siteData.moreAbout);
   renderExperience(siteData.experience);
-  renderPublications(siteData.publications);
-  setText("footer-text", siteData.footerText);
+  renderCards("project-list", siteData.projects);
+  renderCards("publication-list", siteData.publications);
   initTabs();
 })();
